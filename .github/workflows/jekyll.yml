@@ -43,24 +43,20 @@ jobs:
       - name: Minify JS files
         run: |
           uglifyjs assets/js/plugins/jquery.greedy-navigation.js assets/js/_main.js assets/js/theme.js -c -m -o assets/js/main.min.js
-      - name: Enable GitHub Pages
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          code=$(curl -sS -o /tmp/pages-response.json -w "%{http_code}" -X POST \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/${{ github.repository }}/pages" \
-            -d '{"build_type": "workflow"}')
-          echo "PAGES_CODE=$code" >> "$GITHUB_ENV"
-          cat /tmp/pages-response.json
-      - name: Pages API response ${{ env.PAGES_CODE }}
-        run: cat /tmp/pages-response.json
       - name: Build with Jekyll
         run: bundle exec jekyll build --baseurl "/LJT-Homepage"
         env:
           JEKYLL_ENV: production
+      - name: Check GitHub Pages status
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -sS -o _site/pages-status.json -w "Pages GET status: %{http_code}\n" \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages"
+          cat _site/pages-status.json
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v5.0.0
       - name: Deploy to gh-pages branch
