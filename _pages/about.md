@@ -41,15 +41,15 @@ Publications
 - **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**
   - **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
   - *arXiv*, 2025. (First author)
-  - [arXiv](https://arxiv.org/abs/2505.19641) | [GitHub](https://github.com/MiniMax-AI/SynLogic)
+  - [arXiv](https://arxiv.org/abs/2505.19641) · [GitHub](https://github.com/MiniMax-AI/SynLogic)
 - **On the Perception Bottleneck of VLMs for Chart Understanding**
   - **Junteng Liu**, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
   - *arXiv*, 2025. (First author)
-  - [arXiv](https://arxiv.org/abs/2503.18435) | [GitHub](https://github.com/hkust-nlp/Vision4Chart)
+  - [arXiv](https://arxiv.org/abs/2503.18435) · [GitHub](https://github.com/hkust-nlp/Vision4Chart)
 - **On the Universal Truthfulness Hyperplane Inside LLMs**
   - **Junteng Liu**, Shiqi Chen, Yu Cheng, Junxian He.
   - *EMNLP 2024*. (First author)
-  - [arXiv](https://arxiv.org/abs/2407.08582) | [GitHub](https://github.com/hkust-nlp/Universal_Truthfulness_Hyperplane)
+  - [arXiv](https://arxiv.org/abs/2407.08582) · [GitHub](https://github.com/hkust-nlp/Universal_Truthfulness_Hyperplane)
 - **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**
   - Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
   - *ICML 2024*.
