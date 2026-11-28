@@ -22,7 +22,7 @@ repository               : "spallaselvylt934841/LJT-Homepage"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "" # No profile photo provided
+  avatar           : # No profile photo provided
   name             : "Junteng Liu"
   pronouns         :
   bio              : "First-year PhD candidate at HKUST NLP Group"
@@ -180,6 +180,7 @@ exclude:
   - config
   - Dockerfile
   - Gemfile
+  - Gemfile.lock
   - Gruntfile.js
   - gulpfile.js
   - LICENSE
@@ -189,6 +190,10 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - README.md
+  - AGENTS.md
+  - docker-compose.yaml
+  - _config_docker.yml
   - tmp
   - vendor
 keep_files:
