@@ -53,9 +53,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp -r _site /tmp/ljt-homepage-site
           git checkout --orphan gh-pages
           git rm -rf .
-          cp -r _site/. .
+          git clean -fdx
+          cp -r /tmp/ljt-homepage-site/. .
           touch .nojekyll
           git add -A
           git commit -m "Deploy Junteng Liu's personal homepage"
